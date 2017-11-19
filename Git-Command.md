@@ -1,3 +1,6 @@
+### ติดตั้ง package
+1. npm install  ( ทั้ง front & back)
+
 ### โคลน
 1. git clone path
 
