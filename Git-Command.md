@@ -1,3 +1,6 @@
+### โคลน
+1. git clone path
+
 ### เปิด cmd ใน vscode
 1. view
 2. integrated terminal
