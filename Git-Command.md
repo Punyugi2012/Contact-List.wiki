@@ -1,3 +1,9 @@
+### run server
+1. node server.js
+
+### run angular 
+1. ng serve หรือ npm start
+
 ### ติดตั้ง package
 1. npm install  ( ทั้ง front & back)
 
